@@ -1,0 +1,9 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{background:radial-gradient(900px 400px at 85% -10%,#E4E8FF 0,transparent 60%),#F5F6FB;color:#1A1D2E;font-family:Inter,system-ui,sans-serif}
+:focus-visible{outline:2px solid #6366F1;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.card{@apply rounded-3xl border border-slate-200/80 bg-white shadow-[0_1px_2px_rgba(16,24,64,.04),0_8px_24px_rgba(16,24,64,.05)] transition hover:shadow-[0_12px_32px_rgba(16,24,64,.10)]}
+.btn{@apply inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-indigo-600 to-violet-600 px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-indigo-500/25 transition hover:brightness-110 active:scale-95}
+.btn2{@apply inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-forest transition hover:border-indigo-300 hover:bg-sage/60}
+.bg-forest.h-full{background:linear-gradient(90deg,#4F46E5,#8B5CF6)}
+.animgrad{background:linear-gradient(120deg,#12163A,#2E2A7A,#5B3FD0,#1B1F4B);background-size:300% 300%;animation:g 14s ease infinite}@keyframes g{0%,100%{background-position:0 50%}50%{background-position:100% 50%}}
